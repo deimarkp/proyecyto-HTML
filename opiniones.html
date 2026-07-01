@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>García Márquez</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Cormorant+Garamond:wght@400;500;600;700&family=Merriweather:wght@300;400;700&display=swap"
+        rel="stylesheet">
+</head>
+<header>
+    <nav class="nav">
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="historia.html">Historia</a></li>
+            <li><a href="premios.html">Premios</a></li>
+            <li><a href="obras.html">Obras</a></li>
+            <li><a href="opiniones.html">Opiniones</a></li>
+        </ul>
+    </nav>
+</header>
+
+<body>
+    
+    <h1 class="tituloPrincipal">
+            Opioniones
+        </h1>
+        <h2 class="tituloPergamino">Dejanos saber tu opinion!</h2>
+    <div class="contenedorOp">
+    <form action="" class="opinion" method="dialog">
+        <label for="">
+            Nombre:
+        </label> <br>
+        <input type="text" placeholder="Nombre completo"> <br>
+        <label for="">
+            Correo electrónico:
+        </label> <br>
+        <input type="email" placeholder="Correo electrónico"> <br>
+        <label for="">
+            Calificación:
+        </label> <br>
+        <input type="number" placeholder="Calificación" min="1" max="10"> <br>
+        </label>
+        <label for="">
+            Comentario:
+        </label> <br>
+        <textarea name="comentario" id="coment" cols="30" rows="10" maxlength="500"></textarea> <br>
+        <input type="submit" value="Enviar" onclick="enviado()"> <br>
+    </form>
+</div>
+<script src="javascript/script1.js"></script>
+</body>
+<footer>
+    <p>Copyright © 2026 Santiago y Deimar</p>
+</footer>
+
+</html>
